@@ -1,0 +1,10 @@
+{
+  "name": "strata-browser-extension",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Strata browser extension for sorting tabs, bookmarks and the reading list",
+  "scripts": {
+    "test": "node --test tests/strata.test.mjs"
+  }
+}

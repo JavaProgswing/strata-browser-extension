@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Strata: sort tabs and bookmarks",
+  "short_name": "Strata",
+  "version": "1.0.0",
+  "description": "Sort open tabs, your reading list and bookmarks into groups, as broad or as fine as you like. Works offline, with undo.",
+  "minimum_chrome_version": "120",
+  "permissions": ["tabs", "tabGroups", "bookmarks", "readingList", "storage", "favicon"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Sort tabs and bookmarks" },
+  "commands": { "_execute_action": { "suggested_key": { "default": "Alt+Shift+S" } } },
+  "icons": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" }
+}
